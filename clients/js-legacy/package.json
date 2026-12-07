@@ -72,7 +72,7 @@
     "jest": "^30.5.2",
     "prettier": "^3.10.2",
     "rimraf": "^6.1.4",
-    "rollup": "^4.69.2",
+    "rollup": "^4.69.3",
     "rollup-plugin-dts": "^6.5.1",
     "ts-jest": "^29.4.15",
     "typescript": "^6.0.3"
